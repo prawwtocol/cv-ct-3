@@ -1,0 +1,6 @@
+names:
+- road_sign
+nc: 1
+path: /Users/seliverstow/Desktop/cv-ct-3/dataset_yolo
+train: images/train
+val: images/val

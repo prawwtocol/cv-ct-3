@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+scipy
+matplotlib
+tqdm
+kaggle
+motmetrics
+lapx
+pyyaml
